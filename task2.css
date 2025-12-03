@@ -1,0 +1,90 @@
+/* ---------- Global ---------- */
+body {
+    margin: 0;
+    padding: 0;
+    background: #eef2ff; /* soft blue */
+    font-family: "Poppins", sans-serif;
+}
+
+/* ---------- Header Title ---------- */
+.title-bar {
+    background: linear-gradient(to right, #3546d3, #1e3b8b);
+    padding: 22px;
+    text-align: center;
+    color: white;
+    font-size: 30px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.3);
+}
+
+/* ---------- Table Container ---------- */
+.table-container {
+    width: 88%;
+    margin: 35px auto;
+    animation: fadeIn 0.6s ease-in-out;
+}
+
+/* ---------- Table ---------- */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    overflow: hidden;
+    border-radius: 15px;
+    background: white;
+    box-shadow: 0px 6px 25px rgba(0, 0, 0, 0.15);
+}
+
+thead {
+    background: linear-gradient(to right, #4a63e7, #263fa2);
+    color: white;
+}
+
+thead th {
+    padding: 16px;
+    font-size: 17px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+/* ---------- Table Body Rows ---------- */
+tbody tr {
+    text-align: center;
+    font-size: 15px;
+    transition: 0.25s ease;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #f1f4ff;
+}
+
+/* Smooth hover highlight */
+tbody tr:hover {
+    background-color: #dce4ff;
+    transform: scale(1.01);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+tbody td {
+    padding: 13px;
+    font-weight: 500;
+}
+
+/* ---------- Footer ---------- */
+footer {
+    background: linear-gradient(to right, #963722, #05207a);
+    color: white;
+    text-align: center;
+    padding: 18px;
+    margin-top: 50px;
+    font-size: 19px;
+    letter-spacing: 1px;
+    box-shadow: 0 -3px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* ---------- Animation ---------- */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
